@@ -1,0 +1,4 @@
+langgraph>=1.0,<2
+transformers>=4.50
+accelerate>=1.0
+torch>=2.3
